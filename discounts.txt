@@ -1,0 +1,6 @@
+# Discount codes for Standard tickets
+# One code per line:  CODE,PERCENT_OFF
+# Lines starting with # are ignored. Codes are not case-sensitive.
+# Restart the program after changing this file.
+STUDENT,20
+MEMBER,10
